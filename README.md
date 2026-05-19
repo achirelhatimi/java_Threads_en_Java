@@ -126,7 +126,4 @@ To coordinate the multiple parallel execution threads safely, the application im
 <img width="636" height="860" alt="image" src="https://github.com/user-attachments/assets/ee73b3df-a08e-45a3-a491-c2b3397b2f7a" />
 
 
----
 
-## 📜 Authors
-- **Ayoub** - *Department of Computer Science & Digital Systems Engineering*
