@@ -112,16 +112,19 @@ To coordinate the multiple parallel execution threads safely, the application im
 
 ## 📈 Live Simulation Screenshots
 
-*Upload your visual screenshots to display them here!*
+
 
 ### Main Dark Mode Dashboard
-![Dashboard Screenshot Placeholder](dashboard.png)
+<img width="1753" height="1006" alt="image" src="https://github.com/user-attachments/assets/7ab8a7bb-8674-4c2c-b368-bc4e8f676e85" />
+
 
 ### Use Case Model
-![Use Case Diagram Placeholder](usecase_diagram.png)
+<img width="1158" height="432" alt="image" src="https://github.com/user-attachments/assets/36debf1c-e9e7-418a-82c4-99d0d5fc8a52" />
+
 
 ### Class Architecture Diagram
-![Class Diagram Placeholder](uml_diagram.png)
+<img width="636" height="860" alt="image" src="https://github.com/user-attachments/assets/ee73b3df-a08e-45a3-a491-c2b3397b2f7a" />
+
 
 ---
 
